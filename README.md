@@ -14,7 +14,7 @@ The main objectives of this project are:
 ---
 
 ## Dataset overview
-The model is trained on the **FER2013 dataset** - (https://www.kaggle.com/datasets/msambare/fer2013)
+The model is trained on the **FER2013 dataset** - (https://www.kaggle.com/datasets/msambare/fer2013).
 It contains grayscale images of faces categorized into seven emotion classes:
 - Angry
 - Disgust
@@ -28,12 +28,13 @@ It contains grayscale images of faces categorized into seven emotion classes:
 
 ## Model Architecture
 
-The model is a **custom-built Convolutional Neural Network (CNN)**.
+The model is a **Convolutional Neural Network (CNN)**.
 
 ### **Data Preprocessing**
 Data is preprocessed and augmented using **ImageDataGenerator** to improve generalization:
 - Image Size - (48 x 48 x 1)
 - Rescaling pixel values (0–1)
+- Batch Size - 64
 - Rotation
 - Shear
 - Zoom
@@ -75,5 +76,5 @@ Data is preprocessed and augmented using **ImageDataGenerator** to improve gener
 ## Dependencies
 - numpy
 - matplotlib
-- opendatabase
+- opendatasets
 - tensorflow
