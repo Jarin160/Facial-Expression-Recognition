@@ -4,7 +4,7 @@ This project implements a **Facial Emotion Recognition (FER)** system using a **
 
 ---
 
-## 🎯 Objectives
+## Objectives
 
 The main objectives of this project are:
 
@@ -26,7 +26,7 @@ It contains grayscale images of faces categorized into seven emotion classes:
 
 ---
 
-## 🏗️ Model Architecture
+## Model Architecture
 
 The model is a **custom-built Convolutional Neural Network (CNN)**.
 
@@ -62,7 +62,7 @@ Data is preprocessed and augmented using **ImageDataGenerator** to improve gener
 
 ---
 
-## ⚙️ Model Compilation & Training
+## Model Compilation & Training
 
 - **Optimizer:** `Adam`  
 - **Loss Function:** `categorical_crossentropy`  
